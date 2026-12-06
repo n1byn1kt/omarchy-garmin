@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The activity card's page: the most recent activities, one row each.
@@ -21,8 +22,8 @@ Item {
   property string heading: ""
   property string summary: ""
 
-  property color foreground: Color.foreground
-  property color accentColor: Color.accent
+  property color foreground: Commons.Color.foreground
+  property color accentColor: Commons.Color.accent
   property color dim: Qt.darker(foreground, 1.55)
   property string fontFamily: Style.font.family
   property bool muted: false

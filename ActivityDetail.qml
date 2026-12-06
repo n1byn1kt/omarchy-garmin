@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // One activity: what it was, when, and the figures Garmin recorded for it.
@@ -24,9 +25,9 @@ Item {
   property bool linkable: false
   property bool failed: false
 
-  property color foreground: Color.foreground
-  property color accentColor: Color.accent
-  property color urgentColor: Color.urgent
+  property color foreground: Commons.Color.foreground
+  property color accentColor: Commons.Color.accent
+  property color urgentColor: Commons.Color.urgent
   property color dim: Qt.darker(foreground, 1.55)
   property string fontFamily: Style.font.family
   property bool muted: false

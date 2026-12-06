@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Detail panel for the Garmin bar chip.
@@ -1829,10 +1830,10 @@ Panel {
   }
 
   // ---- Palette (taken off the bar so a recoloured bar carries through)
-  readonly property color foreground: root.bar ? root.bar.foreground : Color.foreground
-  readonly property color urgentColor: root.bar ? root.bar.urgent : Color.urgent
+  readonly property color foreground: root.bar ? root.bar.foreground : Commons.Color.foreground
+  readonly property color urgentColor: root.bar ? root.bar.urgent : Commons.Color.urgent
   readonly property color accentColor:
-    root.bar && root.bar.accent !== undefined ? root.bar.accent : Color.accent
+    root.bar && root.bar.accent !== undefined ? root.bar.accent : Commons.Color.accent
   readonly property color dim: Qt.darker(root.foreground, 1.55)
   readonly property string fontFamily: root.bar ? root.bar.fontFamily : Style.font.family
 

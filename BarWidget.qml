@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Garmin health chip for the bar.
@@ -306,8 +307,8 @@ BarWidget {
   // Taken off the bar where the bar defines it, so a transparent bar's
   // recoloured foreground carries through instead of being overpainted.
   readonly property color levelColor: root.levelTone === "urgent"
-    ? (root.bar ? root.bar.urgent : Color.urgent)
-    : (root.bar && root.bar.accent !== undefined ? root.bar.accent : Color.accent)
+    ? (root.bar ? root.bar.urgent : Commons.Color.urgent)
+    : (root.bar && root.bar.accent !== undefined ? root.bar.accent : Commons.Color.accent)
 
   readonly property string asOfText: service.payload && service.payload.asOf ? String(service.payload.asOf) : ""
 

@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Last month of weigh-ins on one Canvas. Same "clean, then paint" shape as
 // CurveCard, but the Y axis auto-scales around the readings — weight is not
@@ -29,9 +30,9 @@ Rectangle {
   // that is actually on screen.
   property bool active: true
 
-  property color foreground: Color.foreground
-  property color accentColor: Color.accent
-  property color urgentColor: Color.urgent
+  property color foreground: Commons.Color.foreground
+  property color accentColor: Commons.Color.accent
+  property color urgentColor: Commons.Color.urgent
   property color dim: Qt.darker(foreground, 1.55)
   property string fontFamily: Style.font.family
   property bool muted: false

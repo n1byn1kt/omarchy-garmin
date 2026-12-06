@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A thin progress track — the hw-tooltip `Meter` idiom, with the colours
 // lifted out to properties so the bar's palette (not the global tokens)
@@ -11,8 +12,8 @@ Item {
   id: root
 
   property real percent: 0
-  property color foreground: Color.foreground
-  property color fillColor: Color.accent
+  property color foreground: Commons.Color.foreground
+  property color fillColor: Commons.Color.accent
 
   implicitHeight: Math.max(2, Style.space(5))
 

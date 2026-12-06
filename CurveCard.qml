@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Today's two curves on one Canvas: Body Battery as a filled line, stress as
 // a thinner line behind it. Adapted from the vitals plugin's paintTileGraph —
@@ -27,9 +28,9 @@ Rectangle {
   // that is actually on screen.
   property bool active: true
 
-  property color foreground: Color.foreground
-  property color accentColor: Color.accent
-  property color urgentColor: Color.urgent
+  property color foreground: Commons.Color.foreground
+  property color accentColor: Commons.Color.accent
+  property color urgentColor: Commons.Color.urgent
   property color dim: Qt.darker(foreground, 1.55)
   property string fontFamily: Style.font.family
   property bool muted: false

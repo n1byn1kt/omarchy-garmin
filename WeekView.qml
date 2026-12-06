@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // One metric, seven days, full panel width: the detail page a card opens.
@@ -36,9 +37,9 @@ Item {
   // One line of week statistics under the chart.
   property string summary: ""
 
-  property color foreground: Color.foreground
-  property color accentColor: Color.accent
-  property color urgentColor: Color.urgent
+  property color foreground: Commons.Color.foreground
+  property color accentColor: Commons.Color.accent
+  property color urgentColor: Commons.Color.urgent
   property color dim: Qt.darker(foreground, 1.55)
   property string fontFamily: Style.font.family
   property bool muted: false
